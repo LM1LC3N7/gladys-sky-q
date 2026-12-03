@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -39,6 +41,7 @@ the notes of the version's GitHub Release.
 - A wake-up or standby blocks the next one until the state is seen changed
   (or 30 s), kept in /data across a restart; the power key is not in the remote key dropdown.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sky-q/releases/tag/v0.1.1
