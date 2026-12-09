@@ -141,3 +141,4 @@ up to date at the end of every milestone.
   `/data` take commands meanwhile. A reconnection clears the deduplication of
   `publishChangedStates` and republishes the status and the Discovery list.
 - Invalid addresses are counted in the status, never shown back.
+- Logo (2026-12-09): none. https://www.sky.com draws its header logo through the page (no logo image file on the site), no press kit or brand page found; the terms of sky.com keep Sky's material to written authorisation. Trademark holder not readable: "their respective owner".

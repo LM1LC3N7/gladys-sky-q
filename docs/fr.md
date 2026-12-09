@@ -185,3 +185,5 @@ un décodeur n'en demande pas.
   ligne).
 - L'application en cours sur le décodeur (Netflix, YouTube...) n'est pas lue.
 - Pas de gestion des enregistrements (supprimer, garder, programmer).
+
+Sky Q et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Sky ni approuvée par Sky.

@@ -61,3 +61,5 @@ Logic ported from [pyskyqremote](https://github.com/RogerSelwyn/skyq_remote)
 (MIT) and the [Home Assistant Sky Q integration](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer)
 (MIT): see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). License:
 Apache-2.0.
+
+Sky Q and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sky.

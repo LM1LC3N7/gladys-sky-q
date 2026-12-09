@@ -165,3 +165,5 @@ read sooner than the interval, and the guard of a wake-up or standby just sent. 
 - No programme title for live TV (the guide is online only).
 - The current application of the box (Netflix, YouTube...) is not read.
 - No recording management (deleting, keeping, booking).
+
+Sky Q and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sky.
