@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Trademark notice (unofficial, not affiliated; no logo on the cover)
@@ -45,7 +47,8 @@ the notes of the version's GitHub Release.
 - A wake-up or standby blocks the next one until the state is seen changed
   (or 30 s), kept in /data across a restart; the power key is not in the remote key dropdown.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sky-q/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sky-q/releases/tag/v0.1.1
